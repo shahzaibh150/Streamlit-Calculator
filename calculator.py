@@ -152,7 +152,7 @@ st.text_input(
 st.markdown("<div style='height:0.2rem'></div>", unsafe_allow_html=True)
 
 rows = [
-    ["C", "⌫", "/", "×"],
+    ["C", "⌫", "÷", "×"],
     ["7", "8", "9", "−"],
     ["4", "5", "6", "＋"],
     ["1", "2", "3", "="],
